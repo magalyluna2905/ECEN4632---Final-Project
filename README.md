@@ -4,7 +4,7 @@
 **Course:** ECEN 4632  
 **Instructor:** Dr. Santos  
 **Semester:** Fall 2026  
-**GitHub Repository:** 
+**GitHub Repository:** https://github.com/magalyluna2905/ECEN4632---Final-Project/tree/main 
 ---
 
 ## 1. Introduction
