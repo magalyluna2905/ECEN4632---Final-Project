@@ -81,8 +81,10 @@ I used an LF411 operational amplifier to convert this current into a measurable 
 The circuit was assembled on a breadboard with the LED and photodiode positioned on opposite sides of the finger.
 
 <img width="1116" height="1078" alt="Experimental setup" src="https://github.com/user-attachments/assets/c9cf844b-d94c-4a03-8296-db014e0899cb" />
+*Figure 4a. Experimental PPG measurement setup.*
+<img width="1114" height="832" alt="image" src="https://github.com/user-attachments/assets/da316d62-e4a4-4488-8e3d-2bab35d6575c" />
 
-*Figure 4. Experimental PPG measurement setup.*
+*Figure 4b. Experimental PPG measurement setup with AD2.*
 
 ### Data Acquisition
 
