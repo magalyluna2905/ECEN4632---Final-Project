@@ -63,7 +63,7 @@ The following components were used to construct the PPG circuit.
 | Infrared LED | SFH 4544 |
 | Photodiode | BPV22F |
 | Operational amplifier | LF411 |
-| LED resistor | 1 kΩ |
+| LED resistor | 220 Ω |
 | Feedback resistor | 1 MΩ |
 | Positive supply | +5 V |
 | Negative supply | -5 V |
